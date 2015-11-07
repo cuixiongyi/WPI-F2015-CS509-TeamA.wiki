@@ -11,4 +11,4 @@ do *NOT* use `git add --all`
 
 or
 
-	git add -i
+	git add -i  \# add file interactively
