@@ -3,6 +3,6 @@
 	git pull origin [branch]
 
 # add
-do *NOT* use <p>git add --all</p>
+do *NOT* use `git add --all`
 	git add -i
 
