@@ -6,6 +6,7 @@
 do *NOT* use `git add --all`
 
 **Use**
+
 	git add hello.java
 
 or
