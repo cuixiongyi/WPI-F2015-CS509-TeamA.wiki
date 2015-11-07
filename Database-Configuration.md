@@ -1,6 +1,11 @@
 1. Install Mysql server and Mysql workbench
+
 2. Start Mysql server in your computer
+    Ubuntu 
+        sudo /etc/init.d/mysql start
+
 3. Change your password so that Mysql can work
+    Edit connection Local instance 3306
 
 3. Open Mysql workbench and create a new schema "RouteFinder". 
    Using "create schema RouteFinder"
