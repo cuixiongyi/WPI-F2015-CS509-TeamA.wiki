@@ -5,6 +5,8 @@
     Ubuntu 
 
         sudo /etc/init.d/mysql start
+        # setup mySQL password
+        mysql -u root password 'password'
 
 3. Change your password so that Mysql can work
 
